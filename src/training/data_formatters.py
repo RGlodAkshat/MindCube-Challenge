@@ -1,5 +1,5 @@
 """
-Data Formatters for Model Training
+Data Formatters for Model Training.
 
 Converts MindCube general prompt data into model-specific SFT formats.
 Supports extensible architecture for adding new model formats.
@@ -10,8 +10,9 @@ import os
 from abc import ABC, abstractmethod
 from typing import Dict, List, Optional, Literal
 from ..utils import load_jsonl, save_json, ensure_dir
+from .deepseek_workflow import format_prompt_item_for_deepseek
 
-ModelType = Literal["qwen2.5vl", "llava", "instructblip"]
+ModelType = Literal["qwen2.5vl", "llava", "instructblip", "deepseek_vl2"]
 
 
 class ModelDataFormatter(ABC):
@@ -258,11 +259,34 @@ class InstructBLIPDataFormatter(ModelDataFormatter):
         return f"{base_name}_instructblip_sft.json"
 
 
+class DeepSeekVL2DataFormatter(ModelDataFormatter):
+    """Data formatter for DeepSeek-VL2 notebook/local SFT experiments."""
+
+    def __init__(self):
+        super().__init__("deepseek_vl2")
+
+    def format_conversation(self, item: Dict) -> Dict:
+        """
+        Convert prompt item to a DeepSeek-friendly conversation record.
+
+        The output intentionally mirrors the conversation structure used by the
+        official DeepSeek-VL2 processor while preserving the original prompt
+        metadata that is helpful for notebook-side experiments.
+        """
+        return format_prompt_item_for_deepseek(item)
+
+    def get_output_filename(self, input_filename: str) -> str:
+        """Generate DeepSeek-specific output filename."""
+        base_name = os.path.splitext(input_filename)[0]
+        return f"{base_name}_deepseek_sft.json"
+
+
 # Formatter registry
 FORMATTER_REGISTRY = {
     "qwen2.5vl": QwenDataFormatter(),
     "llava": LlavaDataFormatter(),
-    "instructblip": InstructBLIPDataFormatter()
+    "instructblip": InstructBLIPDataFormatter(),
+    "deepseek_vl2": DeepSeekVL2DataFormatter(),
 }
 
 

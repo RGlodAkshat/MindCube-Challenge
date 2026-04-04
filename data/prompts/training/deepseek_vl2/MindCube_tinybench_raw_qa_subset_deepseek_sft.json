@@ -1,0 +1,88 @@
+[
+  {
+    "id": "among_group693_q1_5_2",
+    "question": "Based on these four images (image 1, 2, 3, and 4) showing the black sneaker from different viewpoints (front, left, back, and right), with each camera aligned with room walls and partially capturing the surroundings: From the viewpoint presented in image 2, what is to the right of the black sneaker? A. TV B. Wooden dining table C. Light purple sofa D. Brown curtains and windows",
+    "gt_answer": "C",
+    "images": [
+      "data/other_all_image/among/shoe_216/front_007.jpg",
+      "data/other_all_image/among/shoe_216/left_084.jpg",
+      "data/other_all_image/among/shoe_216/back_157.jpg",
+      "data/other_all_image/among/shoe_216/right_246.jpg"
+    ],
+    "system_prompt": "",
+    "prompt": "<image>\n<image>\n<image>\n<image>\n[Task]\nYour task is to analyze the spatial arrangement of objects in the scene by examining the provided images, which show the scene from different viewpoints.\n[Answer Instruction]\nYou only need to provide *ONE* correct answer selecting from the options listed below. For example, if you think the correct answer is 'A. Above' from 'A. Above B. Under C. Front D. Behind', your response should **only** be '<answer>A. Above</answer>'.\n\n[Question]\nBased on these four images (image 1, 2, 3, and 4) showing the black sneaker from different viewpoints (front, left, back, and right), with each camera aligned with room walls and partially capturing the surroundings: From the viewpoint presented in image 2, what is to the right of the black sneaker? A. TV B. Wooden dining table C. Light purple sofa D. Brown curtains and windows",
+    "response": "<answer>C. Light purple sofa</answer>",
+    "conversations": [
+      {
+        "role": "<|User|>",
+        "content": "<image>\n<image>\n<image>\n<image>\n[Task]\nYour task is to analyze the spatial arrangement of objects in the scene by examining the provided images, which show the scene from different viewpoints.\n[Answer Instruction]\nYou only need to provide *ONE* correct answer selecting from the options listed below. For example, if you think the correct answer is 'A. Above' from 'A. Above B. Under C. Front D. Behind', your response should **only** be '<answer>A. Above</answer>'.\n\n[Question]\nBased on these four images (image 1, 2, 3, and 4) showing the black sneaker from different viewpoints (front, left, back, and right), with each camera aligned with room walls and partially capturing the surroundings: From the viewpoint presented in image 2, what is to the right of the black sneaker? A. TV B. Wooden dining table C. Light purple sofa D. Brown curtains and windows",
+        "images": [
+          "data/other_all_image/among/shoe_216/front_007.jpg",
+          "data/other_all_image/among/shoe_216/left_084.jpg",
+          "data/other_all_image/among/shoe_216/back_157.jpg",
+          "data/other_all_image/among/shoe_216/right_246.jpg"
+        ]
+      },
+      {
+        "role": "<|Assistant|>",
+        "content": "<answer>C. Light purple sofa</answer>"
+      }
+    ]
+  },
+  {
+    "id": "among_group458_q0_2_3",
+    "question": "Based on these four images (image 1, 2, 3, and 4) showing the pink bottle from different viewpoints (front, left, back, and right), with each camera aligned with room walls and partially capturing the surroundings: If I am standing at the same spot and facing the same direction as shown in image 1, then I turn right and move forward, will I get closer to the pink plush toy and headboard? A. Yes B. No",
+    "gt_answer": "A",
+    "images": [
+      "data/other_all_image/among/bottle_211/front_022.jpg",
+      "data/other_all_image/among/bottle_211/left_083.jpg",
+      "data/other_all_image/among/bottle_211/back_157.jpg",
+      "data/other_all_image/among/bottle_211/right_256.jpg"
+    ],
+    "system_prompt": "",
+    "prompt": "<image>\n<image>\n<image>\n<image>\n[Task]\nYour task is to analyze the spatial arrangement of objects in the scene by examining the provided images, which show the scene from different viewpoints.\n[Answer Instruction]\nYou only need to provide *ONE* correct answer selecting from the options listed below. For example, if you think the correct answer is 'A. Above' from 'A. Above B. Under C. Front D. Behind', your response should **only** be '<answer>A. Above</answer>'.\n\n[Question]\nBased on these four images (image 1, 2, 3, and 4) showing the pink bottle from different viewpoints (front, left, back, and right), with each camera aligned with room walls and partially capturing the surroundings: If I am standing at the same spot and facing the same direction as shown in image 1, then I turn right and move forward, will I get closer to the pink plush toy and headboard? A. Yes B. No",
+    "response": "<answer>A. Yes</answer>",
+    "conversations": [
+      {
+        "role": "<|User|>",
+        "content": "<image>\n<image>\n<image>\n<image>\n[Task]\nYour task is to analyze the spatial arrangement of objects in the scene by examining the provided images, which show the scene from different viewpoints.\n[Answer Instruction]\nYou only need to provide *ONE* correct answer selecting from the options listed below. For example, if you think the correct answer is 'A. Above' from 'A. Above B. Under C. Front D. Behind', your response should **only** be '<answer>A. Above</answer>'.\n\n[Question]\nBased on these four images (image 1, 2, 3, and 4) showing the pink bottle from different viewpoints (front, left, back, and right), with each camera aligned with room walls and partially capturing the surroundings: If I am standing at the same spot and facing the same direction as shown in image 1, then I turn right and move forward, will I get closer to the pink plush toy and headboard? A. Yes B. No",
+        "images": [
+          "data/other_all_image/among/bottle_211/front_022.jpg",
+          "data/other_all_image/among/bottle_211/left_083.jpg",
+          "data/other_all_image/among/bottle_211/back_157.jpg",
+          "data/other_all_image/among/bottle_211/right_256.jpg"
+        ]
+      },
+      {
+        "role": "<|Assistant|>",
+        "content": "<answer>A. Yes</answer>"
+      }
+    ]
+  },
+  {
+    "id": "among_group603_q1_1_2",
+    "question": "Based on these two views showing the same scene: in which direction did I move from the first view to the second view? A. Directly left B. Diagonally forward and right C. Directly right D. Diagonally forward and left",
+    "gt_answer": "B",
+    "images": [
+      "data/other_all_image/among/detergent_091/left_172.jpg",
+      "data/other_all_image/among/detergent_091/front_268.jpg"
+    ],
+    "system_prompt": "",
+    "prompt": "<image>\n<image>\n[Task]\nYour task is to analyze the spatial arrangement of objects in the scene by examining the provided images, which show the scene from different viewpoints.\n[Answer Instruction]\nYou only need to provide *ONE* correct answer selecting from the options listed below. For example, if you think the correct answer is 'A. Above' from 'A. Above B. Under C. Front D. Behind', your response should **only** be '<answer>A. Above</answer>'.\n\n[Question]\nBased on these two views showing the same scene: in which direction did I move from the first view to the second view? A. Directly left B. Diagonally forward and right C. Directly right D. Diagonally forward and left",
+    "response": "<answer>B. Diagonally forward and right</answer>",
+    "conversations": [
+      {
+        "role": "<|User|>",
+        "content": "<image>\n<image>\n[Task]\nYour task is to analyze the spatial arrangement of objects in the scene by examining the provided images, which show the scene from different viewpoints.\n[Answer Instruction]\nYou only need to provide *ONE* correct answer selecting from the options listed below. For example, if you think the correct answer is 'A. Above' from 'A. Above B. Under C. Front D. Behind', your response should **only** be '<answer>A. Above</answer>'.\n\n[Question]\nBased on these two views showing the same scene: in which direction did I move from the first view to the second view? A. Directly left B. Diagonally forward and right C. Directly right D. Diagonally forward and left",
+        "images": [
+          "data/other_all_image/among/detergent_091/left_172.jpg",
+          "data/other_all_image/among/detergent_091/front_268.jpg"
+        ]
+      },
+      {
+        "role": "<|Assistant|>",
+        "content": "<answer>B. Diagonally forward and right</answer>"
+      }
+    ]
+  }
+]
